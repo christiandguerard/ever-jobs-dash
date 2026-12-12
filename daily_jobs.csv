@@ -1,19 +1,5 @@
 Site,Title,Company,Location,URL,Date
-greenhouse,Lead Producer,Cloud Chamber,"Montréal, Quebec, Canada",https://job-boards.greenhouse.io/cloudchamberen/jobs/8210705003,2026-12-03
-greenhouse,Senior Writer,Cloud Chamber,"Montréal, Quebec, Canada",https://job-boards.greenhouse.io/cloudchamberen/jobs/8046863003,2026-10-30
-greenhouse,Senior Writer,Cloud Chamber,"Novato, California, United States",https://job-boards.greenhouse.io/cloudchamberen/jobs/8046865003,2026-10-30
-greenhouse,Senior Technical Animator,Cloud Chamber,"Novato, California, United States",https://job-boards.greenhouse.io/cloudchamberen/jobs/8046882003,2026-10-29
-greenhouse,Senior Technical Animator,Cloud Chamber,"Montréal, Quebec, Canada",https://job-boards.greenhouse.io/cloudchamberen/jobs/8046880003,2026-10-29
-greenhouse,General Interest Application,Cloud Chamber,"Novato, California, United States",https://job-boards.greenhouse.io/cloudchamberen/jobs/8041833003,2026-10-22
-greenhouse,Lead UI Artist,Cloud Chamber,"Montréal, Quebec, Canada",https://job-boards.greenhouse.io/cloudchamberen/jobs/7989580003,2026-10-08
-greenhouse,Lead Lighting Artist,Cloud Chamber,"Montréal, Quebec, Canada",https://job-boards.greenhouse.io/cloudchamberen/jobs/7856224003,2026-08-17
-greenhouse,Lead Lighting Artist,Cloud Chamber,"Novato, California, United States",https://job-boards.greenhouse.io/cloudchamberen/jobs/7856222003,2026-08-14
-greenhouse,Lead Level Artist,Cloud Chamber,"Novato, California, United States",https://job-boards.greenhouse.io/cloudchamberen/jobs/7812708003,2026-08-13
-greenhouse,Lead Level Artist,Cloud Chamber,"Montréal, Quebec, Canada",https://job-boards.greenhouse.io/cloudchamberen/jobs/7812706003,2026-07-31
-greenhouse,Senior Graphics Engineer,Cloud Chamber,"Novato, California, United States",https://job-boards.greenhouse.io/cloudchamberen/jobs/7720903003,2026-05-04
-greenhouse,Senior Graphics Programmer,Cloud Chamber,"Montréal, Quebec, Canada",https://job-boards.greenhouse.io/cloudchamberen/jobs/7720901003,2026-05-04
-greenhouse,Gameplay Engineer,Cloud Chamber,"Montréal, Quebec, Canada",https://job-boards.greenhouse.io/cloudchamberen/jobs/7660289003,2026-03-10
-greenhouse,Gameplay Engineer,Cloud Chamber,"Novato, California, United States",https://job-boards.greenhouse.io/cloudchamberen/jobs/7655936003,2026-03-10
+greenhouse,Gameplay Engineer,2K,"Montréal, Quebec, Canada",https://job-boards.greenhouse.io/2k/jobs/8226894003,2026-12-11
 greenhouse,Associate Feature Lead,2K,"Chengdu, Sichuan, China",https://job-boards.greenhouse.io/2k/jobs/7761716003,2026-11-26
 greenhouse,Art Director,2K,"San Mateo, California, United States",https://job-boards.greenhouse.io/2k/jobs/8204081003,2026-11-14
 greenhouse,Associate Art Director,2K,"Burnaby, British Columbia, Canada",https://job-boards.greenhouse.io/2k/jobs/8059577003,2026-11-12
@@ -27,14 +13,12 @@ greenhouse,Expert Technical Designer,2K,"Burnaby, British Columbia, Canada",http
 greenhouse,Analyste en assurance qualité linguistique (LQA) arabe /  Localization Quality Assurance Analyst - LQA Arabic,2K,"Montréal, Quebec, Canada",https://job-boards.greenhouse.io/2k/jobs/7964894003,2026-09-04
 greenhouse,Game Designer (Systems),2K,"Burnaby, British Columbia, Canada",https://job-boards.greenhouse.io/2k/jobs/7964932003,2026-08-28
 greenhouse,"Associate Manager, Content Localization",2K,"Tokyo, Chiyoda, Japan",https://job-boards.greenhouse.io/2k/jobs/7772145003,2026-08-20
-greenhouse,Gameplay Engineer,2K,"Novato, California, United States",https://job-boards.greenhouse.io/2k/jobs/7655940003,2026-03-10
 greenhouse,Expert Online Services Software Engineer,2K,"Burnaby, British Columbia, Canada",https://job-boards.greenhouse.io/2k/jobs/7651054003,2026-03-05
 greenhouse,Senior Audio Designer,Highdive,Montreal,https://job-boards.greenhouse.io/highdive/jobs/5300405007,2026-12-09
 greenhouse,Senior Animator - IGC/Gameplay,Highdive,Toronto,https://job-boards.greenhouse.io/highdive/jobs/5300532007,2026-11-18
 greenhouse,Spécialiste DevOps / DevOps Specialist,Highdive,Montreal,https://job-boards.greenhouse.io/highdive/jobs/5294638007,2026-11-13
 greenhouse,Office Administrator / IT Technician,Highdive,Toronto,https://job-boards.greenhouse.io/highdive/jobs/5290121007,2026-11-09
 greenhouse,Gestionnaire de projet (Art conceptuel et sous-traitance) / PM (Concept Art & Outsourcing),Highdive,Montreal,https://job-boards.greenhouse.io/highdive/jobs/5287493007,2026-11-06
-greenhouse,Concepteur audio technique / Technical Audio Designer,Highdive,Greater Montreal,https://job-boards.greenhouse.io/highdive/jobs/5273976007,2026-10-23
 greenhouse,Programmeur moteur senior / Senior Engine Programmer,Highdive,Montreal,https://job-boards.greenhouse.io/highdive/jobs/5267815007,2026-10-16
 greenhouse,Programmeur UI senior / Senior UI Programmer,Highdive,Montreal,https://job-boards.greenhouse.io/highdive/jobs/5267838007,2026-10-16
 greenhouse,Artiste de niveau senior / Senior Level Artist,Highdive,Toronto,https://job-boards.greenhouse.io/highdive/jobs/4985436007,2025-11-20
@@ -44,18 +28,22 @@ greenhouse,Senior Level Designer,Highdive,Toronto,https://job-boards.greenhouse.
 greenhouse,Lead Character Artist,Epic Games,"Cary,North Carolina,United States",https://epicgames.com/careers/jobs/6284369004?gh_jid=6284369004,2026-12-10
 greenhouse,Lead Character Artist,Epic Games,"BLANK,BLANK,Multiple Locations",https://epicgames.com/careers/jobs/6286042004?gh_jid=6286042004,2026-12-10
 greenhouse,Gaming Threat Intelligence Analyst,Epic Games,"Cary,North Carolina,United States",https://epicgames.com/careers/jobs/6238833004?gh_jid=6238833004,2026-11-10
-greenhouse,Gaming Threat Intelligence Analyst,Epic Games,"BLANK,BLANK,Multiple Locations",https://epicgames.com/careers/jobs/6238835004?gh_jid=6238835004,2026-11-10
 greenhouse,Gaming Threat Intelligence Analyst,Epic Games,"Montreal,Quebec,Canada",https://epicgames.com/careers/jobs/6254629004?gh_jid=6254629004,2026-11-10
+greenhouse,Gaming Threat Intelligence Analyst,Epic Games,"BLANK,BLANK,Multiple Locations",https://epicgames.com/careers/jobs/6238835004?gh_jid=6238835004,2026-11-10
 greenhouse,AI Programmer Intern,Epic Games,"Cary,North Carolina,United States",https://epicgames.com/careers/jobs/6251540004?gh_jid=6251540004,2026-11-09
-greenhouse,Counsel (Regulatory),Epic Games,"London,England,United Kingdom",https://epicgames.com/careers/jobs/6230434004?gh_jid=6230434004,2026-11-03
 greenhouse,Counsel (Regulatory),Epic Games,"BLANK,BLANK,Multiple Locations",https://epicgames.com/careers/jobs/6242379004?gh_jid=6242379004,2026-11-03
-greenhouse,"Director, Production (Licensed IP and Partner Titles - Fortnite Ecosystem)",Epic Games,"London,England,United Kingdom",https://epicgames.com/careers/jobs/6235184004?gh_jid=6235184004,2026-10-28
+greenhouse,Counsel (Regulatory),Epic Games,"London,England,United Kingdom",https://epicgames.com/careers/jobs/6230434004?gh_jid=6230434004,2026-11-03
 greenhouse,"Director, Production (Licensed IP and Partner Titles - Fortnite Ecosystem)",Epic Games,"BLANK,BLANK,Multiple Locations",https://epicgames.com/careers/jobs/6235186004?gh_jid=6235186004,2026-10-28
-greenhouse,"Director, Product Management (Discovery, Search, Personalization)",Epic Games,"BLANK,BLANK,Multiple Locations",https://epicgames.com/careers/jobs/6013335004?gh_jid=6013335004,2026-06-03
-greenhouse,"Director, Product Management (Discovery, Search, Personalization)",Epic Games,"Cary,North Carolina,United States",https://epicgames.com/careers/jobs/6013333004?gh_jid=6013333004,2026-06-03
-greenhouse,"Director, Product Management (Discovery, Search, Personalization)",Epic Games,"Vancouver,British Columbia,Canada",https://epicgames.com/careers/jobs/6013462004?gh_jid=6013462004,2026-06-03
-greenhouse,Influencer Marketing Director,Epic Games,"BLANK,BLANK,Multiple Locations",https://epicgames.com/careers/jobs/5998666004?gh_jid=5998666004,2026-05-18
+greenhouse,"Director, Production (Licensed IP and Partner Titles - Fortnite Ecosystem)",Epic Games,"London,England,United Kingdom",https://epicgames.com/careers/jobs/6235184004?gh_jid=6235184004,2026-10-28
+greenhouse,Lead Gameplay Programmer,Epic Games,"Porto Alegre,Rio Grande do Sul,Brazil",https://epicgames.com/careers/jobs/6206043004?gh_jid=6206043004,2026-09-24
+greenhouse,Lead Gameplay Programmer,Epic Games,"Montreal,Quebec,Canada",https://epicgames.com/careers/jobs/6021022004?gh_jid=6021022004,2026-06-12
+greenhouse,Lead Gameplay Programmer,Epic Games,"Cary,North Carolina,United States",https://epicgames.com/careers/jobs/6006101004?gh_jid=6006101004,2026-06-10
 greenhouse,Influencer Marketing Director,Epic Games,"Cary,North Carolina,United States",https://epicgames.com/careers/jobs/5995635004?gh_jid=5995635004,2026-05-18
+greenhouse,Influencer Marketing Director,Epic Games,"BLANK,BLANK,Multiple Locations",https://epicgames.com/careers/jobs/5998666004?gh_jid=5998666004,2026-05-18
+smartrecruiters,Matchmove Artist,Rodeo FX,"Bengaluru, KA, in",https://api.smartrecruiters.com/v1/companies/rodeofx/postings/744000166721612,2026-12-11
+smartrecruiters,Digital Matte Painting Artist,Rodeo FX,"Bengaluru, KA, in",https://api.smartrecruiters.com/v1/companies/rodeofx/postings/744000166718187,2026-12-11
+smartrecruiters,Environment Artist,Rodeo FX,"Bengaluru, KA, in",https://api.smartrecruiters.com/v1/companies/rodeofx/postings/744000166683534,2026-12-11
+smartrecruiters,Grooming Artist,Rodeo FX,"Bengaluru, KA, in",https://api.smartrecruiters.com/v1/companies/rodeofx/postings/744000166680929,2026-12-11
 smartrecruiters,3D Modeling Artist - Senior,Rodeo FX,"Bengaluru, KA, in",https://api.smartrecruiters.com/v1/companies/rodeofx/postings/744000166501168,2026-12-10
 smartrecruiters,Imaging & Color Specialist,Rodeo FX,"Bengaluru, KA, in",https://api.smartrecruiters.com/v1/companies/rodeofx/postings/744000166258900,2026-12-09
 smartrecruiters,Layout Artist - Senior,Rodeo FX,"Bengaluru, KA, in",https://api.smartrecruiters.com/v1/companies/rodeofx/postings/744000166057725,2026-12-08
@@ -64,13 +52,9 @@ smartrecruiters,Previsualization artist - Expression of interest,Rodeo FX,"Montr
 smartrecruiters,VFX Production Assistant IO - Senior,Rodeo FX,"Bengaluru, KA, in",https://api.smartrecruiters.com/v1/companies/rodeofx/postings/744000165088929,2026-12-03
 smartrecruiters,Motion Graphics Artist,Rodeo FX,"Montreal, QC, ca",https://api.smartrecruiters.com/v1/companies/rodeofx/postings/744000165078909,2026-12-03
 smartrecruiters,Artiste Motion Graphics,Rodeo FX,"Montreal, QC, ca",https://api.smartrecruiters.com/v1/companies/rodeofx/postings/744000165073722,2026-12-03
-smartrecruiters,VFX Producer - Senior,Rodeo FX,"Bengaluru, KA, in",https://api.smartrecruiters.com/v1/companies/rodeofx/postings/744000165066224,2026-12-03
 smartrecruiters,Lighting Lead,Rodeo FX,"Montreal, QC, ca",https://api.smartrecruiters.com/v1/companies/rodeofx/postings/744000164828949,2026-12-02
 smartrecruiters,Lighting Lead,Rodeo FX,"Montreal, QC, ca",https://api.smartrecruiters.com/v1/companies/rodeofx/postings/744000164826920,2026-12-02
 smartrecruiters,Coordinateur.trice VFX,Rodeo FX,"Paris, IDF, fr",https://api.smartrecruiters.com/v1/companies/rodeofx/postings/744000164789039,2026-12-02
-smartrecruiters,Compositeur.trice numérique,Rodeo FX,"Montreal, QC, ca",https://api.smartrecruiters.com/v1/companies/rodeofx/postings/744000164650836,2026-12-01
-smartrecruiters,Producteur.trice VFX - Manifestation d’intérêt,Rodeo FX,"Montreal, QC, ca",https://api.smartrecruiters.com/v1/companies/rodeofx/postings/744000164643317,2026-12-01
-smartrecruiters,VFX Producer - Expression of interest,Rodeo FX,"Montreal, QC, ca",https://api.smartrecruiters.com/v1/companies/rodeofx/postings/744000164643809,2026-12-01
 smartrecruiters,Journaliste multifonctions,Videotron,"Québec, QC, ca",https://api.smartrecruiters.com/v1/companies/Videotron/postings/744000166529941,2026-12-10
 smartrecruiters,Chargé·e de contenu omnicanal,Videotron,"Montréal, QC, ca",https://api.smartrecruiters.com/v1/companies/Videotron/postings/744000166522974,2026-12-10
 smartrecruiters,Administrateur·trice de systèmes expert·e,Videotron,"Montréal, QC, ca",https://api.smartrecruiters.com/v1/companies/Videotron/postings/744000166522520,2026-12-10
@@ -86,6 +70,10 @@ smartrecruiters,"Conseiller·ère principal·e  commercialisation et performance
 smartrecruiters,Gestionnaire d'équipe en magasin,Videotron,"Montréal, QC, ca",https://api.smartrecruiters.com/v1/companies/Videotron/postings/744000165991580,2026-12-08
 smartrecruiters,"Architecte, Planification et Architecture des réseaux filaires",Videotron,"Montréal, QC, ca",https://api.smartrecruiters.com/v1/companies/Videotron/postings/744000165831694,2026-12-07
 smartrecruiters,Spécialiste média numérique,Videotron,"Montréal, QC, ca",https://api.smartrecruiters.com/v1/companies/Videotron/postings/744000165830429,2026-12-07
+smartrecruiters,Matchmove Artist,Rodeo FX,"Bengaluru, KA, in",https://api.smartrecruiters.com/v1/companies/RodeoFX/postings/744000166721612,2026-12-11
+smartrecruiters,Digital Matte Painting Artist,Rodeo FX,"Bengaluru, KA, in",https://api.smartrecruiters.com/v1/companies/RodeoFX/postings/744000166718187,2026-12-11
+smartrecruiters,Environment Artist,Rodeo FX,"Bengaluru, KA, in",https://api.smartrecruiters.com/v1/companies/RodeoFX/postings/744000166683534,2026-12-11
+smartrecruiters,Grooming Artist,Rodeo FX,"Bengaluru, KA, in",https://api.smartrecruiters.com/v1/companies/RodeoFX/postings/744000166680929,2026-12-11
 smartrecruiters,3D Modeling Artist - Senior,Rodeo FX,"Bengaluru, KA, in",https://api.smartrecruiters.com/v1/companies/RodeoFX/postings/744000166501168,2026-12-10
 smartrecruiters,Imaging & Color Specialist,Rodeo FX,"Bengaluru, KA, in",https://api.smartrecruiters.com/v1/companies/RodeoFX/postings/744000166258900,2026-12-09
 smartrecruiters,Layout Artist - Senior,Rodeo FX,"Bengaluru, KA, in",https://api.smartrecruiters.com/v1/companies/RodeoFX/postings/744000166057725,2026-12-08
@@ -94,13 +82,9 @@ smartrecruiters,Previsualization artist - Expression of interest,Rodeo FX,"Montr
 smartrecruiters,VFX Production Assistant IO - Senior,Rodeo FX,"Bengaluru, KA, in",https://api.smartrecruiters.com/v1/companies/RodeoFX/postings/744000165088929,2026-12-03
 smartrecruiters,Motion Graphics Artist,Rodeo FX,"Montreal, QC, ca",https://api.smartrecruiters.com/v1/companies/RodeoFX/postings/744000165078909,2026-12-03
 smartrecruiters,Artiste Motion Graphics,Rodeo FX,"Montreal, QC, ca",https://api.smartrecruiters.com/v1/companies/RodeoFX/postings/744000165073722,2026-12-03
-smartrecruiters,VFX Producer - Senior,Rodeo FX,"Bengaluru, KA, in",https://api.smartrecruiters.com/v1/companies/RodeoFX/postings/744000165066224,2026-12-03
 smartrecruiters,Lighting Lead,Rodeo FX,"Montreal, QC, ca",https://api.smartrecruiters.com/v1/companies/RodeoFX/postings/744000164828949,2026-12-02
 smartrecruiters,Lighting Lead,Rodeo FX,"Montreal, QC, ca",https://api.smartrecruiters.com/v1/companies/RodeoFX/postings/744000164826920,2026-12-02
 smartrecruiters,Coordinateur.trice VFX,Rodeo FX,"Paris, IDF, fr",https://api.smartrecruiters.com/v1/companies/RodeoFX/postings/744000164789039,2026-12-02
-smartrecruiters,Compositeur.trice numérique,Rodeo FX,"Montreal, QC, ca",https://api.smartrecruiters.com/v1/companies/RodeoFX/postings/744000164650836,2026-12-01
-smartrecruiters,Producteur.trice VFX - Manifestation d’intérêt,Rodeo FX,"Montreal, QC, ca",https://api.smartrecruiters.com/v1/companies/RodeoFX/postings/744000164643317,2026-12-01
-smartrecruiters,VFX Producer - Expression of interest,Rodeo FX,"Montreal, QC, ca",https://api.smartrecruiters.com/v1/companies/RodeoFX/postings/744000164643809,2026-12-01
 bamboohr,"VANCOUVER, BC - Compositor - MID/SR",barnstormvfx,"Vancouver, British Columbia",https://barnstormvfx.bamboohr.com/careers/56,
 bamboohr,MONTRÉAL (QC) – Artiste en compositing - Compositing Artist,barnstormvfx,"Montreal, Quebec",https://barnstormvfx.bamboohr.com/careers/66,
 bamboohr,ANY LOCATION - General Application - Expression of Interest,barnstormvfx,,https://barnstormvfx.bamboohr.com/careers/114,
