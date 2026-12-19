@@ -1,7 +1,9 @@
 Site,Title,Company,Location,URL,Date
 greenhouse,"Associate Manager, Brand Marketing – 2K Sports",2K,"London, England, United Kingdom",https://job-boards.greenhouse.io/2k/jobs/8236520003,2026-12-18
+greenhouse,"Associate Manager, Integrated Marketing, NBA 2K",2K,"Novato, California, United States",https://job-boards.greenhouse.io/2k/jobs/8232114003,2026-12-18
+greenhouse,"Director of Creative Production, NBA",2K,"Novato, California, United States",https://job-boards.greenhouse.io/2k/jobs/8231790003,2026-12-18
+greenhouse,"Global Integrated Marketing Manager, NBA 2K",2K,"Novato, California, United States",https://job-boards.greenhouse.io/2k/jobs/8236518003,2026-12-18
 greenhouse,Expert Environment Concept Artist,2K,"San Mateo, California, United States",https://job-boards.greenhouse.io/2k/jobs/8225683003,2026-12-14
-greenhouse,Junior Game Capture Artist,2K,"Los Angeles, California, United States; Novato, California, United States",https://job-boards.greenhouse.io/2k/jobs/8225674003,2026-12-12
 greenhouse,Art Director,2K,"San Mateo, California, United States",https://job-boards.greenhouse.io/2k/jobs/8204081003,2026-11-14
 greenhouse,Associate Art Director,2K,"Burnaby, British Columbia, Canada",https://job-boards.greenhouse.io/2k/jobs/8059577003,2026-11-12
 greenhouse,Game Designer (Live Content),2K,"Lunenburg, Nova Scotia, Canada; Nova Scotia, Canada",https://job-boards.greenhouse.io/2k/jobs/8046870003,2026-11-09
@@ -9,10 +11,8 @@ greenhouse,"COORDONNATEUR·RICE DE LOCALISATION - CHINOIS TRADITIONNEL/Localizat
 greenhouse,"Coordonnateur·rice de localisation (chinois simplifié)/Localization Coordinator, Simplified Chinese",2K,"Montréal, Quebec, Canada",https://job-boards.greenhouse.io/2k/jobs/8181262003,2026-11-04
 greenhouse,Gameplay Animator,2K,"Burnaby, British Columbia, Canada",https://job-boards.greenhouse.io/2k/jobs/7989571003,2026-10-22
 greenhouse,"Director, Program Delivery",2K,"Austin, Texas, United States",https://job-boards.greenhouse.io/2k/jobs/7999672003,2026-09-29
-greenhouse,"Lead Developer, Tools",2K,"Quebec, Canada",https://job-boards.greenhouse.io/2k/jobs/7997338003,2026-09-23
 greenhouse,Analyste en assurance qualité linguistique (LQA) arabe /  Localization Quality Assurance Analyst - LQA Arabic,2K,"Montréal, Quebec, Canada",https://job-boards.greenhouse.io/2k/jobs/7964894003,2026-09-04
 greenhouse,"Associate Manager, Content Localization",2K,"Tokyo, Chiyoda, Japan",https://job-boards.greenhouse.io/2k/jobs/7772145003,2026-08-20
-greenhouse,Lead Designer,2K,"San Mateo, California, United States",https://job-boards.greenhouse.io/2k/jobs/7919518003,2026-08-20
 greenhouse,Expert Online Services Software Engineer,2K,"Burnaby, British Columbia, Canada",https://job-boards.greenhouse.io/2k/jobs/7651054003,2026-03-05
 greenhouse,Senior Audio Designer,Highdive,Montreal,https://job-boards.greenhouse.io/highdive/jobs/5300405007,2026-12-09
 greenhouse,Senior Animator - IGC/Gameplay,Highdive,Toronto,https://job-boards.greenhouse.io/highdive/jobs/5300532007,2026-11-18
@@ -53,6 +53,12 @@ smartrecruiters,Previsualization artist - Expression of interest,Rodeo FX,"Montr
 smartrecruiters,VFX Production Assistant IO - Senior,Rodeo FX,"Bengaluru, KA, in",https://api.smartrecruiters.com/v1/companies/rodeofx/postings/744000165088929,2026-12-03
 smartrecruiters,Motion Graphics Artist,Rodeo FX,"Montreal, QC, ca",https://api.smartrecruiters.com/v1/companies/rodeofx/postings/744000165078909,2026-12-03
 smartrecruiters,Artiste Motion Graphics,Rodeo FX,"Montreal, QC, ca",https://api.smartrecruiters.com/v1/companies/rodeofx/postings/744000165073722,2026-12-03
+smartrecruiters,Pigistes en régie vidéo | Centre Vidéotron,Videotron,"Québec, QC, ca",https://api.smartrecruiters.com/v1/companies/Videotron/postings/744000167969038,2026-12-18
+smartrecruiters,Conseiller·ère principal·e - sécurité de l'information,Videotron,"Montréal, QC, ca",https://api.smartrecruiters.com/v1/companies/Videotron/postings/744000167959089,2026-12-18
+smartrecruiters,Analyste Planification et Gestion des Stocks,Videotron,"Montréal, QC, ca",https://api.smartrecruiters.com/v1/companies/Videotron/postings/744000167958754,2026-12-18
+smartrecruiters,Gestionnaire de projet - Télécommunications | Services Affaires,Videotron,"Montréal, QC, ca",https://api.smartrecruiters.com/v1/companies/Videotron/postings/744000167948179,2026-12-18
+smartrecruiters,"Directeur·rice principal·e, Philanthropie et commandites",Videotron,"Montréal, QC, ca",https://api.smartrecruiters.com/v1/companies/Videotron/postings/744000167942419,2026-12-18
+smartrecruiters,"Analyste principal·e, comptabilité et administration",Videotron,"Montréal, QC, ca",https://api.smartrecruiters.com/v1/companies/Videotron/postings/744000167941265,2026-12-18
 smartrecruiters,Agent·e de ventes - Galeries de la Capitale,Videotron,"Québec, QC, ca",https://api.smartrecruiters.com/v1/companies/Videotron/postings/744000167932679,2026-12-18
 smartrecruiters,"Chargé·e de projets, Événements corporatifs",Videotron,"Montréal, QC, ca",https://api.smartrecruiters.com/v1/companies/Videotron/postings/744000167912777,2026-12-18
 smartrecruiters,"Gestionnaire opérations spectacles, Centre Vidéotron",Videotron,"Québec, QC, ca",https://api.smartrecruiters.com/v1/companies/Videotron/postings/744000167915144,2026-12-18
@@ -62,12 +68,6 @@ smartrecruiters,Chargé·e de projets marketing,Videotron,"Montréal, QC, ca",ht
 smartrecruiters,Préposé·e service à la clientèle,Videotron,"Montréal, QC, ca",https://api.smartrecruiters.com/v1/companies/Videotron/postings/744000167881019,2026-12-18
 smartrecruiters,Gestionnaire de projets,Videotron,"Montréal, QC, ca",https://api.smartrecruiters.com/v1/companies/Videotron/postings/744000167756829,2026-12-17
 smartrecruiters,"Agent·e de ventes, Fleur de Lys",Videotron,"Québec, QC, ca",https://api.smartrecruiters.com/v1/companies/Videotron/postings/744000167749172,2026-12-17
-smartrecruiters,Pigistes en régie vidéo | Centre Vidéotron,Videotron,"Québec, QC, ca",https://api.smartrecruiters.com/v1/companies/Videotron/postings/744000167743649,2026-12-17
-smartrecruiters,Conseiller·ère expert·e cybersécurité intelligence artificielle,Videotron,"Montréal, QC, ca",https://api.smartrecruiters.com/v1/companies/Videotron/postings/744000167696759,2026-12-17
-smartrecruiters,Chef·fe de pupitre S-26-4552,Videotron,"Montréal, QC, ca",https://api.smartrecruiters.com/v1/companies/Videotron/postings/744000167511949,2026-12-16
-smartrecruiters,"Partenaire d’Affaires, Acquisition de sites",Videotron,"Montréal, Québec, ca",https://api.smartrecruiters.com/v1/companies/Videotron/postings/744000167304519,2026-12-15
-smartrecruiters,Aide-pressier·ère,Videotron,"Sainte-Anne-des-Plaines, QC, ca",https://api.smartrecruiters.com/v1/companies/Videotron/postings/744000167216804,2026-12-15
-smartrecruiters,Manutenteur·euse de presse,Videotron,"Sainte-Anne-des-Plaines, QC, ca",https://api.smartrecruiters.com/v1/companies/Videotron/postings/744000167220644,2026-12-15
 smartrecruiters,Senior Animation Artist - Temporary Contract - Multiple Roles,Rodeo FX,"Toronto, ON, ca",https://api.smartrecruiters.com/v1/companies/RodeoFX/postings/744000167904326,2026-12-18
 smartrecruiters,Senior Animation Artist - Temporary Contract,Rodeo FX,"Montreal, QC, ca",https://api.smartrecruiters.com/v1/companies/RodeoFX/postings/744000167902100,2026-12-18
 smartrecruiters,Artiste Animateur Senior - Contrat Temporaire,Rodeo FX,"Montreal, QC, ca",https://api.smartrecruiters.com/v1/companies/RodeoFX/postings/744000167902189,2026-12-18
@@ -114,7 +114,6 @@ recruitee,Coordinateur.trice ressources humaines | Human Resources Coordinator,f
 recruitee,AI Lead Artist,framestore,"London, United Kingdom",https://framestore.recruitee.com/o/ai-lead-artist/ai-lead-artist,2026-11-11
 recruitee,AI Supervisor,framestore,"London, United Kingdom",https://framestore.recruitee.com/o/ai-supervisor/ai-supervisor,2026-11-11
 recruitee,Freelance: Houdini Lighting & Look Dev TD,framestore,"New York, United States",https://framestore.recruitee.com/o/freelance-lighting-ny/freelance-lighting-ny,2026-11-10
-recruitee,Production Department Manager,framestore,"Montreal, Canada",https://framestore.recruitee.com/o/directeurtrice-du-departement-de-production-production-department-manager/directeurtrice-du-departement-de-production-production-department-manager,2026-10-22
 recruitee,2D Lead/ 2D Supervisor,framestore,"London, United Kingdom",https://framestore.recruitee.com/o/2d-lead-2d-supervisor/2d-lead-2d-supervisor,2026-10-21
 recruitee,Social Media Editor / Creator,framestore,"London, United Kingdom",https://framestore.recruitee.com/o/social-media-editor-creator/social-media-editor-creator,2026-08-25
 recruitee,Blender Generalist,framestore,"London, United Kingdom",https://framestore.recruitee.com/o/blender-generalist/blender-generalist,2026-08-13
@@ -124,3 +123,4 @@ recruitee,Lighting Supervisor,framestore,"Mumbai, India",https://framestore.recr
 recruitee,Expression of Interest 2026 - Melbourne,framestore,"Melbourne, Australia",https://framestore.recruitee.com/o/expression-of-interest-2026-melbourne/expression-of-interest-2026-melbourne,2026-02-09
 recruitee,Creature FX TD (Houdini),framestore,"London, United Kingdom",https://framestore.recruitee.com/o/creature-fx-td-houdini/creature-fx-td-houdini,2025-07-30
 recruitee,Animator,framestore,"London, United Kingdom",https://framestore.recruitee.com/o/animator-3-6/animator-3-6,2024-05-15
+recruitee,Senior FX TD,framestore,"London, United Kingdom",https://framestore.recruitee.com/o/senior-fx-td-london/senior-fx-td-london,2023-12-15
